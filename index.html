@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LinguaLive - AI 实时翻译</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">
+      <span class="logo-icon">L</span>
+      <span>LinguaLive</span>
+    </div>
+    <span class="header-tag">AI REALTIME TRANSLATOR</span>
+  </header>
+
+  <main class="container">
+
+    <section class="welcome">
+      <p class="eyebrow">BREAK LANGUAGE BARRIERS</p>
+      <h1>让沟通，没有语言障碍。</h1>
+      <p class="subtitle">AI 实时语音翻译，连接中文与世界。</p>
+    </section>
+
+    <section class="translator">
+
+      <div class="direction">
+        <button id="zhToEn" class="direction-btn active">
+          中文 <span>→</span> English
+        </button>
+        <button id="enToZh" class="direction-btn">
+          English <span>→</span> 中文
+        </button>
+      </div>
+
+      <div class="translation-box">
+
+        <div class="language-label">
+          <span id="sourceLabel">中文</span>
+          <span class="live-dot"></span>
+          <span class="label-hint">原文</span>
+        </div>
+
+        <div class="content-area" id="sourceText">
+          等待语音输入……
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="language-label">
+          <span id="targetLabel">English</span>
+          <span class="label-hint">翻译结果</span>
+        </div>
+
+        <div class="content-area result" id="targetText">
+          Translation will appear here...
+        </div>
+
+      </div>
+
+      <div class="control-area">
+        <div class="status" id="status">
+          <span class="status-dot"></span>
+          <span id="statusText">准备就绪</span>
+        </div>
+
+    <button id="micButton" class="mic-button">
+      <span class="mic-icon">🎧</span>
+      <span id="micText">选择视频标签页</span>
+    </button>
+
+       <p class="tip">选择正在播放英文视频的浏览器标签页</p>
+      </div>
+
+    </section>
+
+    <section class="features">
+      <div class="feature">
+        <span>🎧</span>
+        <h3>实时识别</h3>
+        <p>持续接收语音输入</p>
+      </div>
+      <div class="feature">
+        <span>🌐</span>
+        <h3>双向翻译</h3>
+        <p>中文与英语自由切换</p>
+      </div>
+      <div class="feature">
+        <span>🔊</span>
+        <h3>语音播报</h3>
+        <p>听见自然的翻译声音</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    LinguaLive © 2026 · Powered by AI
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+
+# Python 虚拟环境
+.venv/
+venv/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# CUDA 依赖
+libs/
+
+# 模型和缓存
+models/
+.cache/
+huggingface/
+
+# Git 自身
+.git/
+
+# 敏感配置
+.env
+.env.*
+
+# 编辑器和系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

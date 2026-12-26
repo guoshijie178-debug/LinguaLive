@@ -1,0 +1,289 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  background: #f5f7fb;
+  color: #1e293b;
+  min-height: 100vh;
+}
+
+.header {
+  height: 72px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  border-bottom: 1px solid #e8edf4;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.logo-icon {
+  background: #4169e1;
+  color: white;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+}
+
+.header-tag {
+  color: #94a3b8;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.container {
+  max-width: 850px;
+  margin: auto;
+  padding: 65px 20px 40px;
+}
+
+.welcome {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.eyebrow {
+  color: #4169e1;
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+h1 {
+  font-size: 34px;
+  margin-bottom: 14px;
+}
+
+.subtitle {
+  color: #8491a5;
+  font-size: 15px;
+}
+
+.translator {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(30, 50, 90, 0.06);
+}
+
+.direction {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.direction-btn {
+  padding: 11px 20px;
+  border: 1px solid #e2e8f0;
+  background: white;
+  border-radius: 9px;
+  cursor: pointer;
+  color: #64748b;
+}
+
+.direction-btn.active {
+  color: #4169e1;
+  background: #eef2ff;
+  border-color: #4169e1;
+  font-weight: bold;
+}
+
+.direction-btn span {
+  margin: 0 8px;
+}
+
+.translation-box {
+  border: 1px solid #e8edf4;
+  border-radius: 14px;
+  padding: 25px;
+}
+
+.language-label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.label-hint {
+  color: #a0aabc;
+  font-size: 12px;
+  font-weight: normal;
+}
+
+.live-dot, .status-dot {
+  width: 7px;
+  height: 7px;
+  background: #22c55e;
+  border-radius: 50%;
+}
+
+.content-area {
+  min-height: 85px;
+  padding: 20px 0;
+  color: #94a3b8;
+  font-size: 16px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.content-area.result {
+  color: #4169e1;
+}
+
+.divider {
+  height: 1px;
+  background: #edf0f5;
+}
+
+.control-area {
+  text-align: center;
+  padding: 28px 0 5px;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: #8491a5;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.status.recording .status-dot {
+  background: #ef4444;
+  animation: pulse 1s infinite;
+}
+
+.mic-button {
+  border: none;
+  background: #4169e1;
+  color: white;
+  padding: 17px 38px;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(65, 105, 225, 0.25);
+  transition: 0.2s;
+}
+
+.mic-button:hover {
+  background: #3155c5;
+  transform: translateY(-2px);
+}
+
+.mic-button.recording {
+  background: #ef4444;
+}
+
+.mic-icon {
+  margin-right: 8px;
+}
+
+.tip {
+  color: #a0aabc;
+  font-size: 12px;
+  margin-top: 17px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.feature {
+  background: white;
+  padding: 22px 12px;
+  text-align: center;
+  border-radius: 14px;
+}
+
+.feature span {
+  font-size: 25px;
+}
+
+.feature h3 {
+  font-size: 14px;
+  margin: 12px 0 7px;
+}
+
+.feature p {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #a0aabc;
+  font-size: 12px;
+}
+
+@keyframes pulse {
+  50% { opacity: 0.3; }
+}
+
+@media (max-width: 600px) {
+  .header {
+    padding: 0 18px;
+  }
+
+  .header-tag {
+    font-size: 9px;
+  }
+
+  .container {
+    padding-top: 45px;
+  }
+
+  h1 {
+    font-size: 25px;
+  }
+
+  .translator {
+    padding: 18px;
+  }
+
+  .direction {
+    gap: 6px;
+  }
+
+  .direction-btn {
+    padding: 10px;
+    font-size: 12px;
+  }
+
+  .features {
+    gap: 8px;
+  }
+
+  .feature {
+    padding: 17px 5px;
+  }
+
+  .feature p {
+    font-size: 10px;
+  }
+}

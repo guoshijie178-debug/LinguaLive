@@ -1,0 +1,28 @@
+
+{
+  "manifest_version": 3,
+  "name": "LinguaLive",
+  "version": "1.0.0",
+  "description": "AI 实时双语视频字幕",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:8000/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "style.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
