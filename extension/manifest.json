@@ -5,11 +5,17 @@
   "version": "1.0.0",
   "description": "AI 实时双语视频字幕",
   "permissions": [
-    "storage"
+    "storage",
+    "tabCapture",
+    "offscreen"
   ],
   "host_permissions": [
     "http://127.0.0.1:8000/*"
   ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {},
   "content_scripts": [
     {
       "matches": [
