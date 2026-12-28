@@ -1,12 +1,13 @@
 import os
 import ctypes
 
-# 1. 配置 CUDA DLL
-DLL_PATH = (
-    r"C:\Users\gsj\Desktop\LinguaLive"
-    r"\libs\cuBLAS.and.cuDNN_CUDA12_win_v3"
-)
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
+DLL_PATH = os.path.join(
+    BASE_DIR,
+    "libs",
+    "cuBLAS.and.cuDNN_CUDA12_win_v3"
+)
 os.environ["PATH"] = DLL_PATH + os.pathsep + os.environ["PATH"]
 dll_dir = os.add_dll_directory(DLL_PATH)
 

@@ -1,0 +1,5 @@
+fastapi==0.168.5
+uvicorn==0.58.0
+python-multipart==0.0.37
+faster-whisper==1.2.1
+argostranslate==1.11.0
